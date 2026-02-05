@@ -1,0 +1,93 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="card">
+    <div class="title">Toxic Shield AI</div>
+
+    <div class="count">
+      <div class="big" id="toxicCount">0</div>
+      <div class="label">Toxic blocked (session)</div>
+    </div>
+
+    <div class="row">
+      <span>Rewritten</span>
+      <span id="rewrittenCount">0</span>
+    </div>
+
+    <div class="row">
+      <span>Enabled</span>
+      <label class="switch">
+        <input id="enabledToggle" type="checkbox">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <button id="openOptions">Open Dashboard</button>
+    <button id="resetCounts" class="secondary">Reset Counts</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html> -->
+
+
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Toxic Shield AI</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="title">Toxic Shield AI</div>
+
+      <div class="row">
+        <label>User ID</label>
+        <input id="userId" placeholder="e.g. 1" />
+      </div>
+
+      <div class="row">
+        <label>API Base</label>
+        <input id="apiBase" value="http://127.0.0.1:8000" />
+      </div>
+
+      <div class="row switch">
+        <label>Protection</label>
+        <input id="enabled" type="checkbox" />
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="num" id="total">0</div>
+          <div class="lbl">Total</div>
+        </div>
+        <div class="stat">
+          <div class="num" id="blurred">0</div>
+          <div class="lbl">Blurred</div>
+        </div>
+        <div class="stat">
+          <div class="num" id="rewritten">0</div>
+          <div class="lbl">Rewrite</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="save">Save</button>
+        <button id="reset" class="ghost">Reset counts</button>
+      </div>
+
+      <div class="hint">
+        Tip: After you register/login in webapp, your backend returns a <b>user_id</b>. Put it here once.
+      </div>
+
+      <div class="error" id="error"></div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "name": "Toxic Shield AI",
+  "description": "Detects toxic content on social media websites and blurs it.",
+  "version": "1.0.0",
+  "manifest_version": 3,
+
+  "action": {
+    "default_title": "Toxic Shield AI",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": [
+    "http://127.0.0.1:8000/*",
+    "http://localhost:8000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

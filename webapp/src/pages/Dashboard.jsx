@@ -166,27 +166,27 @@ export default function Dashboard() {
           Last updated: {lastUpdated ? lastUpdated.toLocaleTimeString() : "—"}
         </p>
 
-        <div className="grid-4">
-          <div className="card stat">
-            <div className="stat-value">{summary ? summary.total_comments : "—"}</div>
-            <div className="stat-label">Total comments</div>
-          </div>
+      <div className="grid-4">
+  <div className="card stat">
+    <div className="stat-value">{summary ? summary.total_comments : "—"}</div>
+    <div className="stat-label">Total comments</div>
+  </div>
 
-          <div className="card stat">
-            <div className="stat-value">{summary ? summary.toxic_comments : "—"}</div>
-            <div className="stat-label">Toxic detected</div>
-          </div>
+  <div className="card stat">
+    <div className="stat-value">{summary ? summary.blurred_comments : "—"}</div>
+    <div className="stat-label">Toxic detected</div>
+  </div>
 
-          <div className="card stat">
-            <div className="stat-value">{summary ? summary.non_toxic_comments : "—"}</div>
-            <div className="stat-label">Non-toxic</div>
-          </div>
+  <div className="card stat">
+    <div className="stat-value">{summary ? summary.allowed_comments : "—"}</div>
+    <div className="stat-label">Non-toxic</div>
+  </div>
 
-          <div className="card stat">
-            <div className="stat-value">{summary ? summary.rewritten_comments : "—"}</div>
-            <div className="stat-label">Rewritten</div>
-          </div>
-        </div>
+  <div className="card stat">
+    <div className="stat-value">{summary ? summary.rewritten_comments : "—"}</div>
+    <div className="stat-label">Rewritten</div>
+  </div>
+</div>
 
         <div style={{ height: 14 }} />
 
